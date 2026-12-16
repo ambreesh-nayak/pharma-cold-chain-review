@@ -1,0 +1,29 @@
+{
+  "kind": "cold",
+  "title": "Pharma synthetic cold-chain review",
+  "description": "Review shipment evidence without real thresholds or quality decisions.",
+  "decisions": [
+    "accepted",
+    "held"
+  ],
+  "fields": [
+    {
+      "name": "shipment",
+      "label": "Synthetic shipment",
+      "example": "SHIP-001",
+      "type": "text"
+    },
+    {
+      "name": "reference",
+      "label": "Synthetic evidence code",
+      "example": "LAB-001",
+      "type": "text"
+    },
+    {
+      "name": "observation",
+      "label": "within-window / excursion / missing",
+      "example": "within-window",
+      "type": "text"
+    }
+  ]
+}
